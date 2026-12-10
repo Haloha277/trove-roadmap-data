@@ -2169,7 +2169,7 @@
               "description": "Mengenal prinsip asuransi dan fungsi perlindungan risiko.",
               "level": "Intermediate",
               "prerequisites": [
-                "finance-risk"
+                "finance-fraud"
               ],
               "resources": [
                 {
@@ -3048,7 +3048,7 @@
               "resources": [
                 {
                   "title": "Modern Robotics",
-                  "url": "http://modernrobotics.org/",
+                  "url": "https://modernrobotics.org/",
                   "type": "documentation"
                 }
               ]

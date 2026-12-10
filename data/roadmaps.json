@@ -296,7 +296,7 @@
               "resources": [
                 {
                   "title": "MDN: How the Web works",
-                  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/How_the_web_works",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
                   "type": "documentation"
                 }
               ]
@@ -1472,7 +1472,7 @@
               "resources": [
                 {
                   "title": "Nielsen Norman Group UX Research",
-                  "url": "https://www.nngroup.com/topic/user-research/",
+                  "url": "https://www.nngroup.com/topic/research-methods/",
                   "type": "documentation"
                 }
               ]
@@ -1504,7 +1504,7 @@
               "resources": [
                 {
                   "title": "Information architecture",
-                  "url": "https://www.nngroup.com/articles/information-architecture-ia/",
+                  "url": "https://www.nngroup.com/articles/ia-study-guide/",
                   "type": "documentation"
                 }
               ]
@@ -1978,7 +1978,7 @@
               "resources": [
                 {
                   "title": "Google Digital Garage",
-                  "url": "https://grow.google/intl/en/",
+                  "url": "https://grow.google/intl/id_id/learn-skills/",
                   "type": "documentation"
                 }
               ]
@@ -2392,7 +2392,7 @@
               "resources": [
                 {
                   "title": "SEP Political Philosophy",
-                  "url": "https://plato.stanford.edu/entries/political-philosophy/",
+                  "url": "https://plato.stanford.edu/entries/ancient-political/",
                   "type": "documentation"
                 }
               ]
@@ -3104,7 +3104,7 @@
               "resources": [
                 {
                   "title": "ROS 2 tutorials",
-                  "url": "https://docs.ros.org/en/rolling/Tutorials.html",
+                  "url": "https://docs.ros.org/en/rolling/Tutorials/Beginner-CLI-Tools.html",
                   "type": "documentation"
                 }
               ]
@@ -3121,7 +3121,7 @@
               "resources": [
                 {
                   "title": "ROS 2 tutorials",
-                  "url": "https://docs.ros.org/en/rolling/Tutorials.html",
+                  "url": "https://docs.ros.org/en/rolling/Tutorials/Beginner-CLI-Tools.html",
                   "type": "documentation"
                 }
               ]

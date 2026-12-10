@@ -1,0 +1,3134 @@
+{
+  "schemaVersion": "1.0.0",
+  "catalogVersion": "0.1.0",
+  "title": "Trove Roadmap",
+  "description": "Curated directory of learning roadmaps. This is a navigation catalog, not a course platform.",
+  "locale": "id-ID",
+  "lastReviewed": "2026-12-10",
+  "categories": [
+    {
+      "id": "programming-technology",
+      "name": "Programming & Technology",
+      "description": "Pemrograman, pengembangan software, dan teknologi digital."
+    },
+    {
+      "id": "science-mathematics",
+      "name": "Science & Mathematics",
+      "description": "Matematika dan ilmu alam dengan fondasi konseptual."
+    },
+    {
+      "id": "languages",
+      "name": "Languages",
+      "description": "Pembelajaran bahasa asing berdasarkan kemampuan komunikatif."
+    },
+    {
+      "id": "design-creativity",
+      "name": "Design & Creativity",
+      "description": "Desain digital, pengalaman pengguna, dan kreasi 3D."
+    },
+    {
+      "id": "business-economics",
+      "name": "Business & Economics",
+      "description": "Dasar bisnis, kewirausahaan, dan literasi keuangan."
+    },
+    {
+      "id": "humanities-social-sciences",
+      "name": "Humanities & Social Sciences",
+      "description": "Filsafat, sejarah, dan cara memahami masyarakat."
+    },
+    {
+      "id": "engineering-applied-skills",
+      "name": "Engineering & Applied Skills",
+      "description": "Elektronika dan pengantar robotika."
+    }
+  ],
+  "roadmaps": [
+    {
+      "id": "python-developer",
+      "categoryId": "programming-technology",
+      "title": "Python Developer",
+      "summary": "Dari dasar bahasa Python hingga membangun aplikasi dan memilih spesialisasi.",
+      "level": "Beginner → Advanced",
+      "phases": [
+        {
+          "id": "foundations",
+          "title": "Fondasi pemrograman",
+          "topics": [
+            {
+              "id": "python-setup",
+              "title": "Setup dan menjalankan Python",
+              "description": "Memasang Python, menjalankan interpreter, dan memahami cara menjalankan berkas.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "Python setup",
+                  "url": "https://docs.python.org/3/using/index.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "python-syntax",
+              "title": "Sintaks, variabel, dan tipe data",
+              "description": "Mengenal ekspresi, variabel, string, angka, boolean, dan konversi tipe.",
+              "level": "Beginner",
+              "prerequisites": [
+                "python-setup"
+              ],
+              "resources": [
+                {
+                  "title": "Python Tutorial",
+                  "url": "https://docs.python.org/3/tutorial/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "python-control-flow",
+              "title": "Percabangan dan perulangan",
+              "description": "Menggunakan if, for, while, break, dan continue untuk mengatur alur program.",
+              "level": "Beginner",
+              "prerequisites": [
+                "python-syntax"
+              ],
+              "resources": [
+                {
+                  "title": "Control flow",
+                  "url": "https://docs.python.org/3/tutorial/controlflow.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "python-functions",
+              "title": "Fungsi dan modularisasi",
+              "description": "Membuat fungsi, parameter, return value, scope, dan memecah program.",
+              "level": "Beginner",
+              "prerequisites": [
+                "python-control-flow"
+              ],
+              "resources": [
+                {
+                  "title": "Defining functions",
+                  "url": "https://docs.python.org/3/tutorial/controlflow.html#defining-functions",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "core-data",
+          "title": "Struktur data dan pemrograman inti",
+          "topics": [
+            {
+              "id": "python-collections",
+              "title": "Struktur data bawaan",
+              "description": "Memahami list, tuple, set, dictionary, dan kapan menggunakannya.",
+              "level": "Beginner",
+              "prerequisites": [
+                "python-functions"
+              ],
+              "resources": [
+                {
+                  "title": "Data structures",
+                  "url": "https://docs.python.org/3/tutorial/datastructures.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "python-files",
+              "title": "Berkas dan format data",
+              "description": "Membaca/menulis file serta mengenal JSON dan CSV.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "python-collections"
+              ],
+              "resources": [
+                {
+                  "title": "Input and output",
+                  "url": "https://docs.python.org/3/tutorial/inputoutput.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "python-errors",
+              "title": "Error handling",
+              "description": "Membaca traceback dan menangani exception secara terukur.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "python-files"
+              ],
+              "resources": [
+                {
+                  "title": "Errors and exceptions",
+                  "url": "https://docs.python.org/3/tutorial/errors.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "python-oop",
+              "title": "Object-oriented programming",
+              "description": "Memahami class, object, atribut, method, inheritance, dan composition.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "python-collections"
+              ],
+              "resources": [
+                {
+                  "title": "Classes",
+                  "url": "https://docs.python.org/3/tutorial/classes.html",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "build-specialize",
+          "title": "Membangun dan memilih spesialisasi",
+          "topics": [
+            {
+              "id": "python-packages",
+              "title": "Modules, packages, dan environment",
+              "description": "Mengimpor modul serta mengisolasi dependensi proyek.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "python-oop"
+              ],
+              "resources": [
+                {
+                  "title": "Modules",
+                  "url": "https://docs.python.org/3/tutorial/modules.html",
+                  "type": "documentation"
+                },
+                {
+                  "title": "venv",
+                  "url": "https://docs.python.org/3/library/venv.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "python-testing",
+              "title": "Testing dan debugging",
+              "description": "Menulis pengujian dasar dan memperbaiki bug secara sistematis.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "python-packages"
+              ],
+              "resources": [
+                {
+                  "title": "unittest",
+                  "url": "https://docs.python.org/3/library/unittest.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "python-api",
+              "title": "HTTP dan konsumsi API",
+              "description": "Memahami request/response dan mengambil data dari API.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "python-packages"
+              ],
+              "resources": [
+                {
+                  "title": "Requests documentation",
+                  "url": "https://requests.readthedocs.io/en/latest/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "python-specialization",
+              "title": "Pilih jalur lanjutan",
+              "description": "Pilih backend, otomasi, data, atau machine learning sesuai tujuan.",
+              "level": "Advanced",
+              "prerequisites": [
+                "python-testing",
+                "python-api"
+              ],
+              "resources": [
+                {
+                  "title": "Django",
+                  "url": "https://docs.djangoproject.com/",
+                  "type": "documentation"
+                },
+                {
+                  "title": "pandas",
+                  "url": "https://pandas.pydata.org/docs/",
+                  "type": "documentation"
+                },
+                {
+                  "title": "scikit-learn",
+                  "url": "https://scikit-learn.org/stable/user_guide.html",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "web-developer",
+      "categoryId": "programming-technology",
+      "title": "Web Developer",
+      "summary": "Memahami web dari fondasi internet, HTML/CSS/JavaScript, hingga aplikasi web.",
+      "level": "Beginner → Advanced",
+      "phases": [
+        {
+          "id": "web-foundation",
+          "title": "Fondasi web",
+          "topics": [
+            {
+              "id": "web-internet",
+              "title": "Internet, HTTP, dan browser",
+              "description": "Mengenal DNS, request, response, URL, browser, dan client-server.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "MDN: How the Web works",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/How_the_web_works",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "web-html",
+              "title": "HTML semantik",
+              "description": "Menyusun konten halaman dengan elemen HTML yang tepat.",
+              "level": "Beginner",
+              "prerequisites": [
+                "web-internet"
+              ],
+              "resources": [
+                {
+                  "title": "MDN HTML",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "web-css",
+              "title": "CSS dan layout",
+              "description": "Mengatur tipografi, box model, flexbox, grid, dan responsive layout.",
+              "level": "Beginner",
+              "prerequisites": [
+                "web-html"
+              ],
+              "resources": [
+                {
+                  "title": "MDN CSS",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "web-accessibility",
+              "title": "Aksesibilitas dasar",
+              "description": "Membuat struktur, label, kontras, dan navigasi yang dapat digunakan banyak orang.",
+              "level": "Beginner",
+              "prerequisites": [
+                "web-html",
+                "web-css"
+              ],
+              "resources": [
+                {
+                  "title": "MDN Accessibility",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "javascript",
+          "title": "JavaScript dan browser",
+          "topics": [
+            {
+              "id": "web-js-basics",
+              "title": "JavaScript fundamentals",
+              "description": "Mempelajari variabel, tipe data, operator, kondisi, loop, dan fungsi.",
+              "level": "Beginner",
+              "prerequisites": [
+                "web-html",
+                "web-css"
+              ],
+              "resources": [
+                {
+                  "title": "MDN JavaScript",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "web-dom",
+              "title": "DOM dan event",
+              "description": "Memilih elemen, memperbarui tampilan, dan merespons interaksi pengguna.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "web-js-basics"
+              ],
+              "resources": [
+                {
+                  "title": "MDN DOM scripting",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/DOM_scripting",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "web-async",
+              "title": "Asynchronous JavaScript",
+              "description": "Memahami promise, async/await, dan fetch.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "web-js-basics"
+              ],
+              "resources": [
+                {
+                  "title": "MDN async JavaScript",
+                  "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "web-git",
+              "title": "Git dan workflow",
+              "description": "Mengenal commit, branch, remote, dan kolaborasi melalui Git.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "Pro Git",
+                  "url": "https://git-scm.com/book/en/v2",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "web-apps",
+          "title": "Aplikasi dan publikasi",
+          "topics": [
+            {
+              "id": "web-tooling",
+              "title": "Tooling dan package manager",
+              "description": "Menggunakan terminal, npm, dependency, dan build tools.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "web-js-basics",
+                "web-git"
+              ],
+              "resources": [
+                {
+                  "title": "npm documentation",
+                  "url": "https://docs.npmjs.com/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "web-framework",
+              "title": "Framework frontend",
+              "description": "Mempelajari konsep komponen, routing, state, dan data fetching melalui satu framework.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "web-dom",
+                "web-async"
+              ],
+              "resources": [
+                {
+                  "title": "React Learn",
+                  "url": "https://react.dev/learn",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "web-backend",
+              "title": "Backend dan database",
+              "description": "Memahami API, validasi input, autentikasi, dan penyimpanan data.",
+              "level": "Advanced",
+              "prerequisites": [
+                "web-tooling"
+              ],
+              "resources": [
+                {
+                  "title": "Node.js Learn",
+                  "url": "https://nodejs.org/en/learn",
+                  "type": "documentation"
+                },
+                {
+                  "title": "PostgreSQL tutorial",
+                  "url": "https://www.postgresql.org/docs/current/tutorial.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "web-deploy",
+              "title": "Testing dan deployment",
+              "description": "Menguji aplikasi, mengelola konfigurasi, dan menerbitkan aplikasi.",
+              "level": "Advanced",
+              "prerequisites": [
+                "web-framework",
+                "web-backend"
+              ],
+              "resources": [
+                {
+                  "title": "Playwright",
+                  "url": "https://playwright.dev/docs/intro",
+                  "type": "documentation"
+                },
+                {
+                  "title": "Vercel documentation",
+                  "url": "https://vercel.com/docs",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mathematics-foundations",
+      "categoryId": "science-mathematics",
+      "title": "Mathematics Foundations",
+      "summary": "Jalur matematika dari aritmetika dan aljabar menuju kalkulus dan statistika dasar.",
+      "level": "Beginner → Intermediate",
+      "phases": [
+        {
+          "id": "number-sense",
+          "title": "Bilangan dan operasi",
+          "topics": [
+            {
+              "id": "math-arithmetic",
+              "title": "Aritmetika",
+              "description": "Operasi bilangan bulat, pecahan, desimal, rasio, dan persen.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "Khan Academy Math",
+                  "url": "https://www.khanacademy.org/math",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "math-prealgebra",
+              "title": "Pra-aljabar",
+              "description": "Pola, variabel, ekspresi, dan persamaan sederhana.",
+              "level": "Beginner",
+              "prerequisites": [
+                "math-arithmetic"
+              ],
+              "resources": [
+                {
+                  "title": "Khan Academy Pre-algebra",
+                  "url": "https://www.khanacademy.org/math/pre-algebra",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "math-algebra",
+              "title": "Aljabar",
+              "description": "Persamaan linear, pertidaksamaan, sistem persamaan, dan polinomial.",
+              "level": "Beginner",
+              "prerequisites": [
+                "math-prealgebra"
+              ],
+              "resources": [
+                {
+                  "title": "Khan Academy Algebra",
+                  "url": "https://www.khanacademy.org/math/algebra",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "math-functions",
+              "title": "Fungsi dan grafik",
+              "description": "Domain, range, fungsi, dan interpretasi grafik.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "math-algebra"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax Algebra",
+                  "url": "https://openstax.org/subjects/math",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shape-change",
+          "title": "Geometri dan perubahan",
+          "topics": [
+            {
+              "id": "math-geometry",
+              "title": "Geometri",
+              "description": "Sudut, bangun datar, bangun ruang, luas, dan volume.",
+              "level": "Beginner",
+              "prerequisites": [
+                "math-arithmetic"
+              ],
+              "resources": [
+                {
+                  "title": "Khan Academy Geometry",
+                  "url": "https://www.khanacademy.org/math/geometry",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "math-trigonometry",
+              "title": "Trigonometri",
+              "description": "Rasio trigonometri, lingkaran satuan, dan identitas dasar.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "math-geometry",
+                "math-algebra"
+              ],
+              "resources": [
+                {
+                  "title": "Khan Academy Trigonometry",
+                  "url": "https://www.khanacademy.org/math/trigonometry",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "math-precalculus",
+              "title": "Pra-kalkulus",
+              "description": "Fungsi lanjutan, eksponen, logaritma, dan limit intuitif.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "math-functions",
+                "math-trigonometry"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax Precalculus",
+                  "url": "https://openstax.org/details/books/precalculus-2e",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "math-calculus",
+              "title": "Kalkulus dasar",
+              "description": "Konsep limit, turunan, integral, dan penerapannya.",
+              "level": "Advanced",
+              "prerequisites": [
+                "math-precalculus"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax Calculus",
+                  "url": "https://openstax.org/subjects/math",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "data-reasoning",
+          "title": "Statistika dan penalaran",
+          "topics": [
+            {
+              "id": "math-statistics",
+              "title": "Statistika deskriptif",
+              "description": "Membaca data, mean, median, modus, dan sebaran.",
+              "level": "Beginner",
+              "prerequisites": [
+                "math-arithmetic"
+              ],
+              "resources": [
+                {
+                  "title": "Khan Academy Statistics",
+                  "url": "https://www.khanacademy.org/math/statistics-probability",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "math-probability",
+              "title": "Probabilitas",
+              "description": "Ruang sampel, peluang kejadian, dan probabilitas gabungan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "math-statistics"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax Introductory Statistics",
+                  "url": "https://openstax.org/details/books/introductory-statistics-2e",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "math-proof",
+              "title": "Logika dan pembuktian",
+              "description": "Pernyataan, implikasi, kuantor, dan argumen matematis.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "math-algebra"
+              ],
+              "resources": [
+                {
+                  "title": "MIT Mathematics for Computer Science",
+                  "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "math-modeling",
+              "title": "Pemodelan matematika",
+              "description": "Menerjemahkan situasi nyata menjadi model dan menafsirkan hasil.",
+              "level": "Advanced",
+              "prerequisites": [
+                "math-functions",
+                "math-statistics"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax",
+                  "url": "https://openstax.org/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics-foundations",
+      "categoryId": "science-mathematics",
+      "title": "Physics Foundations",
+      "summary": "Membangun pemahaman fisika dari pengukuran dan mekanika menuju listrik, gelombang, dan fisika modern.",
+      "level": "Beginner → Intermediate",
+      "phases": [
+        {
+          "id": "measurement-motion",
+          "title": "Pengukuran dan gerak",
+          "topics": [
+            {
+              "id": "physics-units",
+              "title": "Besaran dan satuan",
+              "description": "Satuan SI, konversi, notasi ilmiah, dan ketidakpastian pengukuran.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "OpenStax College Physics",
+                  "url": "https://openstax.org/details/books/college-physics-2e",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "physics-vectors",
+              "title": "Skalar dan vektor",
+              "description": "Membedakan besaran skalar/vektor dan operasi vektor dasar.",
+              "level": "Beginner",
+              "prerequisites": [
+                "physics-units"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax University Physics Vol. 1",
+                  "url": "https://openstax.org/details/books/university-physics-volume-1",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "physics-kinematics",
+              "title": "Kinematika",
+              "description": "Posisi, perpindahan, kecepatan, percepatan, dan grafik gerak.",
+              "level": "Beginner",
+              "prerequisites": [
+                "physics-vectors"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax University Physics Vol. 1",
+                  "url": "https://openstax.org/details/books/university-physics-volume-1",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "physics-dynamics",
+              "title": "Dinamika dan hukum Newton",
+              "description": "Gaya, massa, hukum Newton, gesekan, dan diagram benda bebas.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "physics-kinematics"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax University Physics Vol. 1",
+                  "url": "https://openstax.org/details/books/university-physics-volume-1",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "energy-waves",
+          "title": "Energi dan gelombang",
+          "topics": [
+            {
+              "id": "physics-work-energy",
+              "title": "Usaha dan energi",
+              "description": "Usaha, energi kinetik, energi potensial, dan konservasi energi.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "physics-dynamics"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax University Physics Vol. 1",
+                  "url": "https://openstax.org/details/books/university-physics-volume-1",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "physics-momentum",
+              "title": "Momentum dan tumbukan",
+              "description": "Momentum, impuls, dan konservasi momentum.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "physics-dynamics"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax University Physics Vol. 1",
+                  "url": "https://openstax.org/details/books/university-physics-volume-1",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "physics-waves",
+              "title": "Gelombang dan bunyi",
+              "description": "Frekuensi, panjang gelombang, superposisi, dan bunyi.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "physics-work-energy"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax University Physics Vol. 1",
+                  "url": "https://openstax.org/details/books/university-physics-volume-1",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "physics-optics",
+              "title": "Cahaya dan optika",
+              "description": "Pemantulan, pembiasan, lensa, dan pembentukan bayangan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "physics-waves"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax College Physics",
+                  "url": "https://openstax.org/details/books/college-physics-2e",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electric-modern",
+          "title": "Listrik dan fisika modern",
+          "topics": [
+            {
+              "id": "physics-electricity",
+              "title": "Listrik dasar",
+              "description": "Muatan, medan listrik, tegangan, arus, dan rangkaian sederhana.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "physics-units"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax University Physics Vol. 2",
+                  "url": "https://openstax.org/details/books/university-physics-volume-2",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "physics-magnetism",
+              "title": "Magnetisme",
+              "description": "Medan magnet dan hubungan listrik-magnet.",
+              "level": "Advanced",
+              "prerequisites": [
+                "physics-electricity"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax University Physics Vol. 2",
+                  "url": "https://openstax.org/details/books/university-physics-volume-2",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "physics-thermo",
+              "title": "Termodinamika",
+              "description": "Suhu, kalor, energi internal, dan hukum termodinamika.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "physics-work-energy"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax University Physics Vol. 2",
+                  "url": "https://openstax.org/details/books/university-physics-volume-2",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "physics-modern",
+              "title": "Pengantar fisika modern",
+              "description": "Gambaran relativitas, kuantum, atom, dan inti atom.",
+              "level": "Advanced",
+              "prerequisites": [
+                "physics-waves",
+                "physics-electricity"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax University Physics Vol. 3",
+                  "url": "https://openstax.org/details/books/university-physics-volume-3",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english-language",
+      "categoryId": "languages",
+      "title": "English Language",
+      "summary": "Mengembangkan kemampuan bahasa Inggris dari fondasi hingga komunikasi mandiri.",
+      "level": "Beginner → Advanced",
+      "phases": [
+        {
+          "id": "english-basics",
+          "title": "Fondasi bahasa",
+          "topics": [
+            {
+              "id": "english-levels",
+              "title": "Pahami level CEFR",
+              "description": "Mengenal A1 sampai C2 dan cara menggunakan deskriptor kemampuan.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "CEFR Companion Volume",
+                  "url": "https://www.coe.int/en/web/common-european-framework-reference-languages",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "english-vocabulary",
+              "title": "Kosakata inti",
+              "description": "Membangun kosakata frekuensi tinggi dalam konteks kalimat.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "British Council LearnEnglish",
+                  "url": "https://learnenglish.britishcouncil.org/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "english-grammar",
+              "title": "Grammar fundamentals",
+              "description": "Mempelajari struktur kalimat, tenses dasar, artikel, dan preposisi.",
+              "level": "Beginner",
+              "prerequisites": [
+                "english-vocabulary"
+              ],
+              "resources": [
+                {
+                  "title": "British Council Grammar",
+                  "url": "https://learnenglish.britishcouncil.org/grammar",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "english-pronunciation",
+              "title": "Pelafalan dasar",
+              "description": "Mengenal bunyi, word stress, dan intonasi yang membantu keterpahaman.",
+              "level": "Beginner",
+              "prerequisites": [
+                "english-vocabulary"
+              ],
+              "resources": [
+                {
+                  "title": "British Council Pronunciation",
+                  "url": "https://learnenglish.britishcouncil.org/skills/speaking",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "english-four-skills",
+          "title": "Empat keterampilan",
+          "topics": [
+            {
+              "id": "english-listening",
+              "title": "Listening",
+              "description": "Melatih pemahaman gagasan utama dan detail dari audio bertingkat.",
+              "level": "Beginner",
+              "prerequisites": [
+                "english-levels"
+              ],
+              "resources": [
+                {
+                  "title": "British Council Listening",
+                  "url": "https://learnenglish.britishcouncil.org/skills/listening",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "english-speaking",
+              "title": "Speaking",
+              "description": "Berlatih percakapan, deskripsi, opini, dan kelancaran berbicara.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "english-grammar",
+                "english-pronunciation"
+              ],
+              "resources": [
+                {
+                  "title": "British Council Speaking",
+                  "url": "https://learnenglish.britishcouncil.org/skills/speaking",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "english-reading",
+              "title": "Reading",
+              "description": "Memahami skimming, scanning, inferensi, dan teks lebih kompleks.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "english-vocabulary"
+              ],
+              "resources": [
+                {
+                  "title": "British Council Reading",
+                  "url": "https://learnenglish.britishcouncil.org/skills/reading",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "english-writing",
+              "title": "Writing",
+              "description": "Menyusun paragraf, koherensi, email, dan esai sederhana.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "english-grammar"
+              ],
+              "resources": [
+                {
+                  "title": "British Council Writing",
+                  "url": "https://learnenglish.britishcouncil.org/skills/writing",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "english-independent",
+          "title": "Komunikasi mandiri",
+          "topics": [
+            {
+              "id": "english-advanced-grammar",
+              "title": "Grammar lanjutan",
+              "description": "Mengembangkan complex sentences, clauses, dan modal meaning.",
+              "level": "Advanced",
+              "prerequisites": [
+                "english-grammar"
+              ],
+              "resources": [
+                {
+                  "title": "Cambridge English Grammar",
+                  "url": "https://www.cambridgeenglish.org/learning-english/activities-for-learners/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "english-critical-reading",
+              "title": "Membaca kritis",
+              "description": "Mengevaluasi argumen, sudut pandang, dan kredibilitas sumber.",
+              "level": "Advanced",
+              "prerequisites": [
+                "english-reading"
+              ],
+              "resources": [
+                {
+                  "title": "British Council LearnEnglish",
+                  "url": "https://learnenglish.britishcouncil.org/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "english-academic",
+              "title": "Academic English",
+              "description": "Mengenal register akademik, parafrasa, dan struktur tulisan formal.",
+              "level": "Advanced",
+              "prerequisites": [
+                "english-writing"
+              ],
+              "resources": [
+                {
+                  "title": "Purdue OWL",
+                  "url": "https://owl.purdue.edu/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "english-assessment",
+              "title": "Persiapan asesmen",
+              "description": "Memahami format asesmen seperti IELTS atau Cambridge sesuai tujuan.",
+              "level": "Advanced",
+              "prerequisites": [
+                "english-listening",
+                "english-speaking",
+                "english-reading",
+                "english-writing"
+              ],
+              "resources": [
+                {
+                  "title": "IELTS preparation",
+                  "url": "https://ielts.org/take-a-test/preparation-resources",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "german-language",
+      "categoryId": "languages",
+      "title": "German Language",
+      "summary": "Jalur bahasa Jerman berdasarkan CEFR dari A1 menuju B2.",
+      "level": "Beginner → Upper-intermediate",
+      "phases": [
+        {
+          "id": "german-a1",
+          "title": "A1 — Pemula",
+          "topics": [
+            {
+              "id": "german-sounds",
+              "title": "Alfabet dan pelafalan",
+              "description": "Mengenal bunyi bahasa Jerman, umlaut, dan aturan pelafalan dasar.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "Goethe practice materials",
+                  "url": "https://www.goethe.de/en/spr/ueb.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "german-greetings",
+              "title": "Salam dan perkenalan",
+              "description": "Memperkenalkan diri, menyebut asal, bahasa, dan informasi pribadi.",
+              "level": "Beginner",
+              "prerequisites": [
+                "german-sounds"
+              ],
+              "resources": [
+                {
+                  "title": "Goethe German exercises",
+                  "url": "https://www.goethe.de/en/spr/ueb.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "german-nouns",
+              "title": "Artikel dan kata benda",
+              "description": "Memahami gender kata benda, artikel, dan bentuk jamak dasar.",
+              "level": "Beginner",
+              "prerequisites": [
+                "german-greetings"
+              ],
+              "resources": [
+                {
+                  "title": "DW Learn German",
+                  "url": "https://learngerman.dw.com/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "german-present",
+              "title": "Kalimat dan Präsens",
+              "description": "Membentuk kalimat sederhana dan mengonjugasi verba umum.",
+              "level": "Beginner",
+              "prerequisites": [
+                "german-nouns"
+              ],
+              "resources": [
+                {
+                  "title": "DW Learn German",
+                  "url": "https://learngerman.dw.com/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-a2-b1",
+          "title": "A2–B1 — Komunikasi mandiri",
+          "topics": [
+            {
+              "id": "german-cases",
+              "title": "Kasus nominatif dan akusatif",
+              "description": "Mengenal fungsi kasus dalam kalimat dan perubahan artikel.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "german-present"
+              ],
+              "resources": [
+                {
+                  "title": "Goethe practice materials",
+                  "url": "https://www.goethe.de/en/spr/ueb.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "german-past",
+              "title": "Perfekt dan Präteritum dasar",
+              "description": "Menceritakan pengalaman dan kejadian masa lalu.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "german-cases"
+              ],
+              "resources": [
+                {
+                  "title": "DW Learn German",
+                  "url": "https://learngerman.dw.com/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "german-dative",
+              "title": "Dativ dan preposisi",
+              "description": "Menggunakan dativ serta preposisi yang umum.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "german-cases"
+              ],
+              "resources": [
+                {
+                  "title": "Goethe practice materials",
+                  "url": "https://www.goethe.de/en/spr/ueb.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "german-b1-skills",
+              "title": "Menyampaikan opini dan alasan",
+              "description": "Membaca, mendengar, menulis, dan berbicara tentang topik sehari-hari.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "german-past",
+                "german-dative"
+              ],
+              "resources": [
+                {
+                  "title": "Goethe German exams",
+                  "url": "https://www.goethe.de/en/spr/kup/prf.html",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "german-b2",
+          "title": "B2 — Kemampuan lebih luas",
+          "topics": [
+            {
+              "id": "german-complex",
+              "title": "Struktur kalimat kompleks",
+              "description": "Menggunakan subordinate clauses, connectors, dan passive voice.",
+              "level": "Advanced",
+              "prerequisites": [
+                "german-b1-skills"
+              ],
+              "resources": [
+                {
+                  "title": "DW Learn German",
+                  "url": "https://learngerman.dw.com/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "german-vocabulary",
+              "title": "Kosakata tematik",
+              "description": "Memperluas kosakata untuk pendidikan, pekerjaan, dan isu sosial.",
+              "level": "Advanced",
+              "prerequisites": [
+                "german-b1-skills"
+              ],
+              "resources": [
+                {
+                  "title": "Goethe practice materials",
+                  "url": "https://www.goethe.de/en/spr/ueb.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "german-argument",
+              "title": "Diskusi dan argumentasi",
+              "description": "Menyampaikan pendapat terstruktur dan menanggapi argumen.",
+              "level": "Advanced",
+              "prerequisites": [
+                "german-complex"
+              ],
+              "resources": [
+                {
+                  "title": "Goethe exams",
+                  "url": "https://www.goethe.de/en/spr/kup/prf.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "german-b2-assessment",
+              "title": "Persiapan B2",
+              "description": "Mengenal format ujian dan mengevaluasi empat keterampilan.",
+              "level": "Advanced",
+              "prerequisites": [
+                "german-argument",
+                "german-vocabulary"
+              ],
+              "resources": [
+                {
+                  "title": "Goethe B2",
+                  "url": "https://www.goethe.de/en/spr/kup/prf/prf/gzb2.html",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ui-ux-design",
+      "categoryId": "design-creativity",
+      "title": "UI/UX Design",
+      "summary": "Mempelajari riset pengguna, arsitektur informasi, desain antarmuka, prototyping, dan evaluasi.",
+      "level": "Beginner → Intermediate",
+      "phases": [
+        {
+          "id": "design-foundation",
+          "title": "Fondasi desain",
+          "topics": [
+            {
+              "id": "design-principles",
+              "title": "Prinsip visual",
+              "description": "Memahami hierarki, alignment, contrast, repetition, dan whitespace.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "Nielsen Norman Group",
+                  "url": "https://www.nngroup.com/articles/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "design-color-type",
+              "title": "Warna dan tipografi",
+              "description": "Memilih warna dan tipografi berdasarkan keterbacaan dan konteks.",
+              "level": "Beginner",
+              "prerequisites": [
+                "design-principles"
+              ],
+              "resources": [
+                {
+                  "title": "Material Design",
+                  "url": "https://m3.material.io/foundations",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "design-layout",
+              "title": "Layout dan grid",
+              "description": "Menyusun komposisi, spacing, dan sistem layout responsif.",
+              "level": "Beginner",
+              "prerequisites": [
+                "design-principles"
+              ],
+              "resources": [
+                {
+                  "title": "Material Design Layout",
+                  "url": "https://m3.material.io/foundations/layout/understanding-layout/overview",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "design-tools",
+              "title": "Tools desain",
+              "description": "Mengenal workflow desain berbasis komponen dan file desain.",
+              "level": "Beginner",
+              "prerequisites": [
+                "design-layout"
+              ],
+              "resources": [
+                {
+                  "title": "Figma Learn",
+                  "url": "https://help.figma.com/hc/en-us",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ux-research",
+          "title": "UX research dan struktur",
+          "topics": [
+            {
+              "id": "design-research",
+              "title": "Riset pengguna",
+              "description": "Menyusun pertanyaan riset, wawancara, dan observasi secara etis.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "design-principles"
+              ],
+              "resources": [
+                {
+                  "title": "Nielsen Norman Group UX Research",
+                  "url": "https://www.nngroup.com/topic/user-research/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "design-personas",
+              "title": "Sintesis temuan",
+              "description": "Mengelompokkan temuan tanpa mengarang persona atau kebutuhan pengguna.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "design-research"
+              ],
+              "resources": [
+                {
+                  "title": "GOV.UK Service Manual",
+                  "url": "https://www.gov.uk/service-manual/user-research",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "design-ia",
+              "title": "Information architecture",
+              "description": "Menyusun hierarki konten, navigasi, dan labeling.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "design-research"
+              ],
+              "resources": [
+                {
+                  "title": "Information architecture",
+                  "url": "https://www.nngroup.com/articles/information-architecture-ia/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "design-flows",
+              "title": "User flows dan wireframes",
+              "description": "Menggambarkan alur tugas dan kerangka layar sebelum visual final.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "design-ia"
+              ],
+              "resources": [
+                {
+                  "title": "Figma Learn",
+                  "url": "https://help.figma.com/hc/en-us",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design-prototype",
+          "title": "Prototyping dan evaluasi",
+          "topics": [
+            {
+              "id": "design-components",
+              "title": "Design systems",
+              "description": "Membuat komponen, variasi, token, dan aturan konsistensi.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "design-tools",
+                "design-layout"
+              ],
+              "resources": [
+                {
+                  "title": "Material Design",
+                  "url": "https://m3.material.io/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "design-prototype-topic",
+              "title": "Prototyping",
+              "description": "Membuat prototipe interaktif untuk menguji alur utama.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "design-flows",
+                "design-components"
+              ],
+              "resources": [
+                {
+                  "title": "Figma prototyping",
+                  "url": "https://help.figma.com/hc/en-us/categories/360002051613-Design",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "design-usability",
+              "title": "Usability testing",
+              "description": "Mengamati pengguna menyelesaikan tugas dan mencatat hambatan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "design-prototype-topic"
+              ],
+              "resources": [
+                {
+                  "title": "Usability testing",
+                  "url": "https://www.nngroup.com/articles/usability-testing-101/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "design-accessibility",
+              "title": "Accessible interface",
+              "description": "Memperhatikan kontras, keyboard, fokus, label, dan WCAG.",
+              "level": "Advanced",
+              "prerequisites": [
+                "design-components"
+              ],
+              "resources": [
+                {
+                  "title": "W3C WAI",
+                  "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blender-3d",
+      "categoryId": "design-creativity",
+      "title": "3D Creation with Blender",
+      "summary": "Jalur dasar pembuatan objek 3D, material, pencahayaan, animasi, dan rendering.",
+      "level": "Beginner → Intermediate",
+      "phases": [
+        {
+          "id": "blender-start",
+          "title": "Memulai Blender",
+          "topics": [
+            {
+              "id": "blender-interface",
+              "title": "Navigasi dan antarmuka",
+              "description": "Mengenal viewport, transform, selection, dan workspace.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "Blender Manual",
+                  "url": "https://docs.blender.org/manual/en/latest/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "blender-mesh",
+              "title": "Mesh modeling",
+              "description": "Memahami vertex, edge, face, edit mode, dan modifier dasar.",
+              "level": "Beginner",
+              "prerequisites": [
+                "blender-interface"
+              ],
+              "resources": [
+                {
+                  "title": "Blender Modeling",
+                  "url": "https://docs.blender.org/manual/en/latest/modeling/index.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "blender-transform",
+              "title": "Transform dan organisasi",
+              "description": "Menggunakan origin, pivot, collection, dan naming yang rapi.",
+              "level": "Beginner",
+              "prerequisites": [
+                "blender-interface"
+              ],
+              "resources": [
+                {
+                  "title": "Blender Manual",
+                  "url": "https://docs.blender.org/manual/en/latest/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "blender-topology",
+              "title": "Topology dasar",
+              "description": "Mengenal edge loops, normals, dan mesh yang mudah diedit.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "blender-mesh"
+              ],
+              "resources": [
+                {
+                  "title": "Blender Modeling",
+                  "url": "https://docs.blender.org/manual/en/latest/modeling/index.html",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blender-lookdev",
+          "title": "Material dan pencahayaan",
+          "topics": [
+            {
+              "id": "blender-uv",
+              "title": "UV mapping",
+              "description": "Membuka UV dan menyiapkan permukaan untuk tekstur.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "blender-topology"
+              ],
+              "resources": [
+                {
+                  "title": "Blender UV",
+                  "url": "https://docs.blender.org/manual/en/latest/modeling/meshes/uv/index.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "blender-material",
+              "title": "Material dan shader",
+              "description": "Menyusun material menggunakan shader nodes.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "blender-mesh"
+              ],
+              "resources": [
+                {
+                  "title": "Blender Shader Nodes",
+                  "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/index.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "blender-light",
+              "title": "Lighting dan kamera",
+              "description": "Mengatur sumber cahaya, kamera, komposisi, dan exposure.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "blender-material"
+              ],
+              "resources": [
+                {
+                  "title": "Blender Lighting",
+                  "url": "https://docs.blender.org/manual/en/latest/render/lights/index.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "blender-render",
+              "title": "Rendering",
+              "description": "Memilih engine dan mengatur kualitas render sesuai perangkat.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "blender-light"
+              ],
+              "resources": [
+                {
+                  "title": "Blender Rendering",
+                  "url": "https://docs.blender.org/manual/en/latest/render/index.html",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "blender-motion",
+          "title": "Animasi dan output",
+          "topics": [
+            {
+              "id": "blender-keyframes",
+              "title": "Keyframe animation",
+              "description": "Menganimasikan transformasi dan membaca timeline.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "blender-transform"
+              ],
+              "resources": [
+                {
+                  "title": "Blender Animation",
+                  "url": "https://docs.blender.org/manual/en/latest/animation/index.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "blender-rig",
+              "title": "Rigging dasar",
+              "description": "Mengenal armature, bones, dan parenting.",
+              "level": "Advanced",
+              "prerequisites": [
+                "blender-keyframes"
+              ],
+              "resources": [
+                {
+                  "title": "Blender Rigging",
+                  "url": "https://docs.blender.org/manual/en/latest/animation/armatures/index.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "blender-simulation",
+              "title": "Simulasi dasar",
+              "description": "Mengenal sistem simulasi dan batasan komputasi.",
+              "level": "Advanced",
+              "prerequisites": [
+                "blender-keyframes"
+              ],
+              "resources": [
+                {
+                  "title": "Blender Physics",
+                  "url": "https://docs.blender.org/manual/en/latest/physics/index.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "blender-output",
+              "title": "Export dan portofolio",
+              "description": "Mengekspor hasil dan menyusun proyek untuk ditinjau.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "blender-render"
+              ],
+              "resources": [
+                {
+                  "title": "Blender Manual",
+                  "url": "https://docs.blender.org/manual/en/latest/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entrepreneurship",
+      "categoryId": "business-economics",
+      "title": "Entrepreneurship Foundations",
+      "summary": "Memahami masalah pelanggan, model bisnis, validasi ide, operasi, dan dasar pemasaran.",
+      "level": "Beginner → Intermediate",
+      "phases": [
+        {
+          "id": "business-problem",
+          "title": "Masalah dan pelanggan",
+          "topics": [
+            {
+              "id": "biz-problem",
+              "title": "Identifikasi masalah",
+              "description": "Menentukan masalah spesifik dan kelompok pengguna yang terdampak.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "Strategyzer resources",
+                  "url": "https://www.strategyzer.com/library",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "biz-customer",
+              "title": "Riset pelanggan",
+              "description": "Menyusun wawancara dan menguji asumsi secara etis.",
+              "level": "Beginner",
+              "prerequisites": [
+                "biz-problem"
+              ],
+              "resources": [
+                {
+                  "title": "Strategyzer",
+                  "url": "https://www.strategyzer.com/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "biz-value",
+              "title": "Value proposition",
+              "description": "Menjelaskan nilai yang ditawarkan dan alternatif yang sudah ada.",
+              "level": "Beginner",
+              "prerequisites": [
+                "biz-customer"
+              ],
+              "resources": [
+                {
+                  "title": "Value Proposition Canvas",
+                  "url": "https://www.strategyzer.com/library/the-value-proposition-canvas",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "biz-model",
+              "title": "Business model",
+              "description": "Memetakan pelanggan, kanal, biaya, pendapatan, dan aktivitas utama.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "biz-value"
+              ],
+              "resources": [
+                {
+                  "title": "Business Model Canvas",
+                  "url": "https://www.strategyzer.com/library/the-business-model-canvas",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "business-validation",
+          "title": "Validasi dan keuangan",
+          "topics": [
+            {
+              "id": "biz-hypothesis",
+              "title": "Hipotesis dan eksperimen",
+              "description": "Merancang eksperimen kecil untuk menguji asumsi paling berisiko.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "biz-model"
+              ],
+              "resources": [
+                {
+                  "title": "Strategyzer testing business ideas",
+                  "url": "https://www.strategyzer.com/library/testing-business-ideas-book",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "biz-cost",
+              "title": "Biaya dan harga",
+              "description": "Mengenal biaya tetap, variabel, margin, dan penetapan harga dasar.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "biz-model"
+              ],
+              "resources": [
+                {
+                  "title": "SBA business guide",
+                  "url": "https://www.sba.gov/business-guide/plan-your-business",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "biz-cashflow",
+              "title": "Arus kas dasar",
+              "description": "Membedakan laba, kas, pemasukan, pengeluaran, dan runway.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "biz-cost"
+              ],
+              "resources": [
+                {
+                  "title": "SBA manage finances",
+                  "url": "https://www.sba.gov/business-guide/manage-your-business/manage-your-finances",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "biz-risk",
+              "title": "Risiko dan etika",
+              "description": "Mengenali risiko operasional, privasi, hukum, dan perlindungan pelanggan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "biz-customer"
+              ],
+              "resources": [
+                {
+                  "title": "SBA business guide",
+                  "url": "https://www.sba.gov/business-guide",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "business-launch",
+          "title": "Operasi dan pertumbuhan",
+          "topics": [
+            {
+              "id": "biz-marketing",
+              "title": "Pemasaran dasar",
+              "description": "Memahami segmentasi, positioning, pesan, dan kanal pemasaran.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "biz-value"
+              ],
+              "resources": [
+                {
+                  "title": "Google Digital Garage",
+                  "url": "https://grow.google/intl/en/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "biz-sales",
+              "title": "Penjualan dan layanan",
+              "description": "Membangun proses penjualan yang transparan dan layanan pelanggan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "biz-customer"
+              ],
+              "resources": [
+                {
+                  "title": "SBA marketing and sales",
+                  "url": "https://www.sba.gov/business-guide/manage-your-business/marketing-sales",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "biz-operations",
+              "title": "Operasional",
+              "description": "Mendokumentasikan proses, kualitas, dan pengelolaan pemasok.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "biz-cashflow"
+              ],
+              "resources": [
+                {
+                  "title": "SBA manage business",
+                  "url": "https://www.sba.gov/business-guide/manage-your-business",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "biz-growth",
+              "title": "Evaluasi pertumbuhan",
+              "description": "Mengukur indikator yang relevan dan memutuskan eksperimen berikutnya.",
+              "level": "Advanced",
+              "prerequisites": [
+                "biz-marketing",
+                "biz-operations"
+              ],
+              "resources": [
+                {
+                  "title": "Strategyzer library",
+                  "url": "https://www.strategyzer.com/library",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personal-finance",
+      "categoryId": "business-economics",
+      "title": "Personal Finance Foundations",
+      "summary": "Literasi keuangan dasar: anggaran, tabungan, risiko, dan keputusan finansial yang bertanggung jawab.",
+      "level": "Beginner",
+      "phases": [
+        {
+          "id": "finance-basics",
+          "title": "Dasar keuangan",
+          "topics": [
+            {
+              "id": "finance-needs",
+              "title": "Kebutuhan dan keinginan",
+              "description": "Membedakan kebutuhan, keinginan, prioritas, dan tujuan keuangan.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "OJK Sikapi Uangmu",
+                  "url": "https://sikapiuangmu.ojk.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "finance-budget",
+              "title": "Anggaran sederhana",
+              "description": "Mencatat pemasukan dan pengeluaran serta membuat anggaran realistis.",
+              "level": "Beginner",
+              "prerequisites": [
+                "finance-needs"
+              ],
+              "resources": [
+                {
+                  "title": "OJK Sikapi Uangmu",
+                  "url": "https://sikapiuangmu.ojk.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "finance-saving",
+              "title": "Tabungan dan tujuan",
+              "description": "Membuat tujuan tabungan dan memahami dana darurat secara umum.",
+              "level": "Beginner",
+              "prerequisites": [
+                "finance-budget"
+              ],
+              "resources": [
+                {
+                  "title": "OJK",
+                  "url": "https://www.ojk.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "finance-banking",
+              "title": "Layanan keuangan",
+              "description": "Memahami rekening, biaya, bunga, dan keamanan layanan keuangan.",
+              "level": "Beginner",
+              "prerequisites": [
+                "finance-budget"
+              ],
+              "resources": [
+                {
+                  "title": "Bank Indonesia",
+                  "url": "https://www.bi.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "finance-risk",
+          "title": "Risiko dan perlindungan",
+          "topics": [
+            {
+              "id": "finance-interest",
+              "title": "Bunga dan inflasi",
+              "description": "Memahami bunga sederhana/majemuk dan dampak inflasi.",
+              "level": "Beginner",
+              "prerequisites": [
+                "finance-saving"
+              ],
+              "resources": [
+                {
+                  "title": "Bank Indonesia",
+                  "url": "https://www.bi.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "finance-debt",
+              "title": "Utang dan kredit",
+              "description": "Mengenali biaya pinjaman, kewajiban, dan risiko utang konsumtif.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "finance-interest"
+              ],
+              "resources": [
+                {
+                  "title": "OJK",
+                  "url": "https://www.ojk.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "finance-fraud",
+              "title": "Penipuan keuangan",
+              "description": "Mengenali tanda penipuan, phishing, dan praktik investasi ilegal.",
+              "level": "Beginner",
+              "prerequisites": [
+                "finance-banking"
+              ],
+              "resources": [
+                {
+                  "title": "OJK waspada investasi",
+                  "url": "https://www.ojk.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "finance-insurance",
+              "title": "Konsep perlindungan risiko",
+              "description": "Mengenal prinsip asuransi dan fungsi perlindungan risiko.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "finance-risk"
+              ],
+              "resources": [
+                {
+                  "title": "OJK",
+                  "url": "https://www.ojk.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "finance-decisions",
+          "title": "Keputusan jangka panjang",
+          "topics": [
+            {
+              "id": "finance-goals",
+              "title": "Perencanaan tujuan",
+              "description": "Menghubungkan tujuan, jangka waktu, dan kemampuan keuangan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "finance-budget"
+              ],
+              "resources": [
+                {
+                  "title": "OJK Sikapi Uangmu",
+                  "url": "https://sikapiuangmu.ojk.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "finance-investing",
+              "title": "Konsep investasi",
+              "description": "Mempelajari risiko, diversifikasi, horizon waktu, dan tidak ada imbal hasil pasti.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "finance-interest",
+                "finance-fraud"
+              ],
+              "resources": [
+                {
+                  "title": "Investor.gov",
+                  "url": "https://www.investor.gov/introduction-investing",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "finance-tax",
+              "title": "Pajak dasar",
+              "description": "Mengenal fungsi pajak dan konsep kewajiban perpajakan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "finance-goals"
+              ],
+              "resources": [
+                {
+                  "title": "Direktorat Jenderal Pajak",
+                  "url": "https://www.pajak.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "finance-review",
+              "title": "Evaluasi keuangan",
+              "description": "Meninjau anggaran dan tujuan secara berkala tanpa mengejar hasil instan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "finance-goals"
+              ],
+              "resources": [
+                {
+                  "title": "OJK",
+                  "url": "https://www.ojk.go.id/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philosophy-foundations",
+      "categoryId": "humanities-social-sciences",
+      "title": "Philosophy Foundations",
+      "summary": "Mengenal pertanyaan utama filsafat, logika, etika, epistemologi, dan membaca argumen.",
+      "level": "Beginner → Intermediate",
+      "phases": [
+        {
+          "id": "philosophy-intro",
+          "title": "Memulai filsafat",
+          "topics": [
+            {
+              "id": "phil-questions",
+              "title": "Apa itu filsafat?",
+              "description": "Mengenal pertanyaan tentang pengetahuan, realitas, nilai, dan penalaran.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "Stanford Encyclopedia of Philosophy",
+                  "url": "https://plato.stanford.edu/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "phil-argument",
+              "title": "Argumen dan penalaran",
+              "description": "Membedakan premis, kesimpulan, validitas, dan kekuatan argumen.",
+              "level": "Beginner",
+              "prerequisites": [
+                "phil-questions"
+              ],
+              "resources": [
+                {
+                  "title": "Internet Encyclopedia of Philosophy",
+                  "url": "https://iep.utm.edu/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "phil-fallacies",
+              "title": "Kesalahan berpikir",
+              "description": "Mengenali kekeliruan informal dan menghindari straw man serta ad hominem.",
+              "level": "Beginner",
+              "prerequisites": [
+                "phil-argument"
+              ],
+              "resources": [
+                {
+                  "title": "Internet Encyclopedia of Philosophy",
+                  "url": "https://iep.utm.edu/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "phil-reading",
+              "title": "Membaca teks filosofis",
+              "description": "Merekonstruksi tesis, alasan, keberatan, dan konteks tulisan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "phil-argument"
+              ],
+              "resources": [
+                {
+                  "title": "Stanford Encyclopedia of Philosophy",
+                  "url": "https://plato.stanford.edu/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philosophy-branches",
+          "title": "Cabang utama",
+          "topics": [
+            {
+              "id": "phil-ethics",
+              "title": "Etika",
+              "description": "Mempelajari konsekuensialisme, deontologi, dan etika kebajikan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "phil-argument"
+              ],
+              "resources": [
+                {
+                  "title": "SEP Ethics",
+                  "url": "https://plato.stanford.edu/entries/ethics-virtue/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "phil-knowledge",
+              "title": "Epistemologi",
+              "description": "Mengkaji pengetahuan, justifikasi, skeptisisme, dan bukti.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "phil-argument"
+              ],
+              "resources": [
+                {
+                  "title": "SEP Epistemology",
+                  "url": "https://plato.stanford.edu/entries/epistemology/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "phil-reality",
+              "title": "Metafisika",
+              "description": "Mengenal pertanyaan tentang keberadaan, identitas, sebab, dan waktu.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "phil-questions"
+              ],
+              "resources": [
+                {
+                  "title": "SEP Metaphysics",
+                  "url": "https://plato.stanford.edu/entries/metaphysics/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "phil-politics",
+              "title": "Filsafat politik",
+              "description": "Mempelajari keadilan, kebebasan, hak, dan legitimasi kekuasaan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "phil-ethics"
+              ],
+              "resources": [
+                {
+                  "title": "SEP Political Philosophy",
+                  "url": "https://plato.stanford.edu/entries/political-philosophy/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "philosophy-practice",
+          "title": "Analisis dan praktik",
+          "topics": [
+            {
+              "id": "phil-logic",
+              "title": "Logika formal dasar",
+              "description": "Mengenal proposisi, operator logika, dan inferensi.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "phil-argument"
+              ],
+              "resources": [
+                {
+                  "title": "Open Logic Project",
+                  "url": "https://openlogicproject.org/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "phil-comparison",
+              "title": "Membandingkan pandangan",
+              "description": "Membandingkan dua posisi berdasarkan argumen, bukan stereotip.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "phil-reading"
+              ],
+              "resources": [
+                {
+                  "title": "Stanford Encyclopedia of Philosophy",
+                  "url": "https://plato.stanford.edu/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "phil-writing",
+              "title": "Menulis esai argumentatif",
+              "description": "Menyusun tesis, alasan, contoh, keberatan, dan tanggapan.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "phil-argument",
+                "phil-reading"
+              ],
+              "resources": [
+                {
+                  "title": "Purdue OWL",
+                  "url": "https://owl.purdue.edu/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "phil-independent",
+              "title": "Kajian mandiri",
+              "description": "Memilih pertanyaan dan menyusun analisis dengan rujukan yang dapat diperiksa.",
+              "level": "Advanced",
+              "prerequisites": [
+                "phil-writing"
+              ],
+              "resources": [
+                {
+                  "title": "PhilPapers",
+                  "url": "https://philpapers.org/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world-history",
+      "categoryId": "humanities-social-sciences",
+      "title": "World History Foundations",
+      "summary": "Membangun pemahaman kronologi, sumber sejarah, peradaban, dan sejarah modern secara kontekstual.",
+      "level": "Beginner → Intermediate",
+      "phases": [
+        {
+          "id": "history-method",
+          "title": "Cara kerja sejarah",
+          "topics": [
+            {
+              "id": "history-evidence",
+              "title": "Sumber sejarah",
+              "description": "Membedakan sumber primer/sekunder dan mengevaluasi asal-usul sumber.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "World History Encyclopedia",
+                  "url": "https://www.worldhistory.org/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "history-timeline",
+              "title": "Kronologi dan periodisasi",
+              "description": "Memahami garis waktu dan keterbatasan pembagian periode sejarah.",
+              "level": "Beginner",
+              "prerequisites": [
+                "history-evidence"
+              ],
+              "resources": [
+                {
+                  "title": "Khan Academy World History",
+                  "url": "https://www.khanacademy.org/humanities/world-history",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "history-context",
+              "title": "Konteks sejarah",
+              "description": "Menghubungkan peristiwa dengan kondisi sosial, ekonomi, politik, dan geografis.",
+              "level": "Beginner",
+              "prerequisites": [
+                "history-timeline"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax World History",
+                  "url": "https://openstax.org/subjects/social-sciences",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "history-bias",
+              "title": "Bias dan interpretasi",
+              "description": "Membandingkan perspektif dan membedakan fakta, interpretasi, dan klaim.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "history-evidence"
+              ],
+              "resources": [
+                {
+                  "title": "World History Encyclopedia",
+                  "url": "https://www.worldhistory.org/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-early",
+          "title": "Masyarakat awal dan dunia klasik",
+          "topics": [
+            {
+              "id": "history-prehistory",
+              "title": "Prasejarah dan pertanian",
+              "description": "Mengenal bukti arkeologis, migrasi manusia, dan revolusi pertanian.",
+              "level": "Beginner",
+              "prerequisites": [
+                "history-context"
+              ],
+              "resources": [
+                {
+                  "title": "Smithsonian Human Origins",
+                  "url": "https://humanorigins.si.edu/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "history-civilizations",
+              "title": "Peradaban awal",
+              "description": "Mengkaji Mesopotamia, Mesir, Lembah Indus, dan Tiongkok awal.",
+              "level": "Beginner",
+              "prerequisites": [
+                "history-prehistory"
+              ],
+              "resources": [
+                {
+                  "title": "World History Encyclopedia",
+                  "url": "https://www.worldhistory.org/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "history-classical",
+              "title": "Dunia klasik",
+              "description": "Mengenal Yunani, Romawi, Persia, India, dan dinasti Tiongkok.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "history-civilizations"
+              ],
+              "resources": [
+                {
+                  "title": "Khan Academy World History",
+                  "url": "https://www.khanacademy.org/humanities/world-history",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "history-networks",
+              "title": "Jaringan perdagangan dan pertukaran",
+              "description": "Mempelajari Jalur Sutra, Samudra Hindia, dan pertukaran budaya.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "history-classical"
+              ],
+              "resources": [
+                {
+                  "title": "World History Encyclopedia",
+                  "url": "https://www.worldhistory.org/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "history-modern",
+          "title": "Dunia modern",
+          "topics": [
+            {
+              "id": "history-medieval",
+              "title": "Dunia abad pertengahan",
+              "description": "Mengkaji kerajaan, jaringan keagamaan, perdagangan, dan masyarakat regional.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "history-networks"
+              ],
+              "resources": [
+                {
+                  "title": "Khan Academy World History",
+                  "url": "https://www.khanacademy.org/humanities/world-history",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "history-earlymodern",
+              "title": "Era modern awal",
+              "description": "Mempelajari ekspansi maritim, kolonialisme, dan perubahan intelektual.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "history-medieval"
+              ],
+              "resources": [
+                {
+                  "title": "OpenStax World History",
+                  "url": "https://openstax.org/subjects/social-sciences",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "history-revolutions",
+              "title": "Revolusi dan industrialisasi",
+              "description": "Memahami perubahan politik, sosial, dan ekonomi sejak abad ke-18.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "history-earlymodern"
+              ],
+              "resources": [
+                {
+                  "title": "Khan Academy World History",
+                  "url": "https://www.khanacademy.org/humanities/world-history",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "history-contemporary",
+              "title": "Sejarah kontemporer",
+              "description": "Mengkaji perang dunia, dekolonisasi, Perang Dingin, dan dunia pasca-1990.",
+              "level": "Advanced",
+              "prerequisites": [
+                "history-revolutions"
+              ],
+              "resources": [
+                {
+                  "title": "UN Digital Library",
+                  "url": "https://digitallibrary.un.org/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electronics-foundations",
+      "categoryId": "engineering-applied-skills",
+      "title": "Electronics Foundations",
+      "summary": "Mengenal komponen, rangkaian, pengukuran, dan sistem digital dengan praktik aman.",
+      "level": "Beginner → Intermediate",
+      "phases": [
+        {
+          "id": "electronics-basics",
+          "title": "Dasar listrik dan komponen",
+          "topics": [
+            {
+              "id": "elec-safety",
+              "title": "Keselamatan dan alat ukur",
+              "description": "Mengenal tegangan, arus, polaritas, batas alat, dan keselamatan rangkaian tegangan rendah.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "All About Circuits",
+                  "url": "https://www.allaboutcircuits.com/textbook/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "elec-components",
+              "title": "Komponen dasar",
+              "description": "Mengenal resistor, kapasitor, LED, diode, transistor, dan datasheet.",
+              "level": "Beginner",
+              "prerequisites": [
+                "elec-safety"
+              ],
+              "resources": [
+                {
+                  "title": "SparkFun Learn",
+                  "url": "https://learn.sparkfun.com/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "elec-ohm",
+              "title": "Hukum Ohm dan daya",
+              "description": "Menghitung hubungan tegangan, arus, resistansi, dan daya.",
+              "level": "Beginner",
+              "prerequisites": [
+                "elec-components"
+              ],
+              "resources": [
+                {
+                  "title": "All About Circuits",
+                  "url": "https://www.allaboutcircuits.com/textbook/direct-current/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "elec-series-parallel",
+              "title": "Rangkaian seri dan paralel",
+              "description": "Menganalisis arus dan tegangan pada rangkaian sederhana.",
+              "level": "Beginner",
+              "prerequisites": [
+                "elec-ohm"
+              ],
+              "resources": [
+                {
+                  "title": "All About Circuits",
+                  "url": "https://www.allaboutcircuits.com/textbook/direct-current/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electronics-circuits",
+          "title": "Analisis rangkaian",
+          "topics": [
+            {
+              "id": "elec-kirchhoff",
+              "title": "Hukum Kirchhoff",
+              "description": "Menggunakan KCL dan KVL untuk menganalisis rangkaian.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "elec-series-parallel"
+              ],
+              "resources": [
+                {
+                  "title": "All About Circuits",
+                  "url": "https://www.allaboutcircuits.com/textbook/direct-current/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "elec-capacitors",
+              "title": "Kapasitor dan induktor",
+              "description": "Memahami penyimpanan energi dan respons rangkaian dasar.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "elec-kirchhoff"
+              ],
+              "resources": [
+                {
+                  "title": "All About Circuits",
+                  "url": "https://www.allaboutcircuits.com/textbook/alternating-current/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "elec-transistors",
+              "title": "Transistor dan switching",
+              "description": "Mengenal transistor sebagai sakelar dan penguat dasar.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "elec-components",
+                "elec-kirchhoff"
+              ],
+              "resources": [
+                {
+                  "title": "SparkFun Learn",
+                  "url": "https://learn.sparkfun.com/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "elec-datasheets",
+              "title": "Membaca datasheet",
+              "description": "Menemukan pinout, absolute maximum ratings, dan parameter komponen.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "elec-components"
+              ],
+              "resources": [
+                {
+                  "title": "SparkFun Learn",
+                  "url": "https://learn.sparkfun.com/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "electronics-digital",
+          "title": "Elektronika digital dan proyek",
+          "topics": [
+            {
+              "id": "elec-logic",
+              "title": "Logika digital",
+              "description": "Mengenal binary, gerbang logika, dan tabel kebenaran.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "elec-kirchhoff"
+              ],
+              "resources": [
+                {
+                  "title": "Nandland",
+                  "url": "https://nandland.com/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "elec-microcontroller",
+              "title": "Mikrokontroler",
+              "description": "Memahami GPIO, input/output, dan pemrograman board pemula.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "elec-logic"
+              ],
+              "resources": [
+                {
+                  "title": "Arduino documentation",
+                  "url": "https://docs.arduino.cc/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "elec-sensors",
+              "title": "Sensor dan aktuator",
+              "description": "Menghubungkan sensor dan aktuator dengan memperhatikan batas listrik.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "elec-microcontroller"
+              ],
+              "resources": [
+                {
+                  "title": "Arduino Project Hub",
+                  "url": "https://projecthub.arduino.cc/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "elec-project",
+              "title": "Proyek integrasi",
+              "description": "Mendokumentasikan rangkaian, kode, pengujian, dan keterbatasan proyek.",
+              "level": "Advanced",
+              "prerequisites": [
+                "elec-sensors",
+                "elec-datasheets"
+              ],
+              "resources": [
+                {
+                  "title": "Arduino documentation",
+                  "url": "https://docs.arduino.cc/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "robotics-foundations",
+      "categoryId": "engineering-applied-skills",
+      "title": "Robotics Foundations",
+      "summary": "Pengantar robotika melalui mekanika, elektronika, pemrograman, sensor, dan kontrol.",
+      "level": "Beginner → Intermediate",
+      "phases": [
+        {
+          "id": "robotics-principles",
+          "title": "Prinsip robotika",
+          "topics": [
+            {
+              "id": "robot-what",
+              "title": "Sistem robot",
+              "description": "Mengenal sensor, aktuator, kontroler, power, dan lingkungan robot.",
+              "level": "Beginner",
+              "prerequisites": [],
+              "resources": [
+                {
+                  "title": "NASA Robotics",
+                  "url": "https://www.nasa.gov/robotics/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "robot-mechanics",
+              "title": "Mekanika dasar",
+              "description": "Mempelajari gerak, gaya, torsi, roda, gear, dan struktur.",
+              "level": "Beginner",
+              "prerequisites": [
+                "robot-what"
+              ],
+              "resources": [
+                {
+                  "title": "MIT OpenCourseWare",
+                  "url": "https://ocw.mit.edu/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "robot-electronics",
+              "title": "Elektronika robot",
+              "description": "Memahami motor, driver, sensor, dan catu daya tingkat pemula.",
+              "level": "Beginner",
+              "prerequisites": [
+                "robot-what"
+              ],
+              "resources": [
+                {
+                  "title": "Arduino documentation",
+                  "url": "https://docs.arduino.cc/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "robot-programming",
+              "title": "Pemrograman kontrol",
+              "description": "Menggunakan logika, fungsi, dan pembacaan sensor untuk mengendalikan sistem.",
+              "level": "Beginner",
+              "prerequisites": [
+                "robot-electronics"
+              ],
+              "resources": [
+                {
+                  "title": "Arduino language reference",
+                  "url": "https://docs.arduino.cc/language-reference/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "robot-sensing",
+          "title": "Sensor dan gerak",
+          "topics": [
+            {
+              "id": "robot-sensors",
+              "title": "Sensor dan kalibrasi",
+              "description": "Mengenal sensor jarak, cahaya, garis, dan pembacaan yang bising.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "robot-electronics"
+              ],
+              "resources": [
+                {
+                  "title": "Arduino Project Hub",
+                  "url": "https://projecthub.arduino.cc/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "robot-motors",
+              "title": "Motor dan aktuasi",
+              "description": "Mengendalikan motor DC dan servo dengan driver yang sesuai.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "robot-electronics"
+              ],
+              "resources": [
+                {
+                  "title": "Arduino documentation",
+                  "url": "https://docs.arduino.cc/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "robot-feedback",
+              "title": "Kontrol umpan balik",
+              "description": "Mengenal feedback, error, setpoint, dan konsep PID secara konseptual.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "robot-sensors",
+                "robot-motors"
+              ],
+              "resources": [
+                {
+                  "title": "Control Tutorials for MATLAB and Simulink",
+                  "url": "https://ctms.engin.umich.edu/",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "robot-kinematics",
+              "title": "Kinematika robot",
+              "description": "Mengenal koordinat, posisi, orientasi, dan gerak dasar manipulator.",
+              "level": "Advanced",
+              "prerequisites": [
+                "robot-mechanics",
+                "robot-feedback"
+              ],
+              "resources": [
+                {
+                  "title": "Modern Robotics",
+                  "url": "http://modernrobotics.org/",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "robot-integration",
+          "title": "Integrasi sistem",
+          "topics": [
+            {
+              "id": "robot-simulation",
+              "title": "Simulasi robot",
+              "description": "Mengenal simulasi sebelum menguji perangkat fisik.",
+              "level": "Intermediate",
+              "prerequisites": [
+                "robot-programming"
+              ],
+              "resources": [
+                {
+                  "title": "Webots documentation",
+                  "url": "https://cyberbotics.com/doc/guide/index",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "robot-ros",
+              "title": "Pengantar ROS 2",
+              "description": "Memahami node, topic, message, dan komunikasi sistem robot.",
+              "level": "Advanced",
+              "prerequisites": [
+                "robot-programming",
+                "robot-sensors"
+              ],
+              "resources": [
+                {
+                  "title": "ROS 2 documentation",
+                  "url": "https://docs.ros.org/en/rolling/index.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "robot-autonomy",
+              "title": "Persepsi dan otonomi",
+              "description": "Mengenal konsep lokalisasi, pemetaan, dan perencanaan gerak.",
+              "level": "Advanced",
+              "prerequisites": [
+                "robot-simulation",
+                "robot-ros"
+              ],
+              "resources": [
+                {
+                  "title": "ROS 2 tutorials",
+                  "url": "https://docs.ros.org/en/rolling/Tutorials.html",
+                  "type": "documentation"
+                }
+              ]
+            },
+            {
+              "id": "robot-project",
+              "title": "Proyek robot terintegrasi",
+              "description": "Merancang proyek kecil, menguji perilaku, dan mendokumentasikan hasil.",
+              "level": "Advanced",
+              "prerequisites": [
+                "robot-feedback",
+                "robot-simulation"
+              ],
+              "resources": [
+                {
+                  "title": "ROS 2 tutorials",
+                  "url": "https://docs.ros.org/en/rolling/Tutorials.html",
+                  "type": "documentation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

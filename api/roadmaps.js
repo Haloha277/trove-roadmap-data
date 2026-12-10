@@ -1,7 +1,4 @@
-import { readFileSync } from "node:fs";
-
-const catalogUrl = new URL("../data/roadmaps.json", import.meta.url);
-const catalog = JSON.parse(readFileSync(catalogUrl, "utf8"));
+import catalog from "../data/roadmaps.json" with { type: "json" };
 
 export default function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");

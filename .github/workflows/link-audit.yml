@@ -1,0 +1,33 @@
+name: External Link Audit
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 1 * *"
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Audit external resource URLs
+        run: npm run audit:links
+      - name: Upload link audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: roadmap-link-audit
+          path: |
+            reports/link-audit.json
+            reports/link-audit.md
+          if-no-files-found: error
+          retention-days: 30

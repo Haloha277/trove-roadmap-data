@@ -23,7 +23,7 @@ jobs:
           const root = await fetch(base + "/");
           assert.equal(root.status, 200, "root route must return HTTP 200");
           const html = await root.text();
-          assert.match(html, /Roadmap Catalog/, "root page must render the Roadmap Catalog");
+          assert.ok(html.includes("Roadmap Catalog"), "root page must render the Roadmap Catalog");
 
           const health = await fetch(base + "/api/health");
           assert.equal(health.status, 200, "health endpoint must return HTTP 200");
@@ -34,9 +34,9 @@ jobs:
 
           const catalogResponse = await fetch(base + "/api/roadmaps");
           assert.equal(catalogResponse.status, 200, "catalog endpoint must return HTTP 200");
-          assert.match(catalogResponse.headers.get("content-type") || "", /application\\/json/i);
+          assert.ok((catalogResponse.headers.get("content-type") || "").includes("application/json"));
           assert.equal(catalogResponse.headers.get("access-control-allow-origin"), "*");
-          assert.match(catalogResponse.headers.get("access-control-allow-methods") || "", /GET/);
+          assert.ok((catalogResponse.headers.get("access-control-allow-methods") || "").includes("GET"));
           const catalog = await catalogResponse.json();
 
           let phases = 0, topics = 0, resources = 0;
@@ -66,7 +66,7 @@ jobs:
           });
           assert.equal(preflight.status, 204, "CORS preflight must return HTTP 204");
           assert.equal(preflight.headers.get("access-control-allow-origin"), "*");
-          assert.match(preflight.headers.get("access-control-allow-methods") || "", /GET/);
+          assert.ok((preflight.headers.get("access-control-allow-methods") || "").includes("GET"));
 
           const unsupported = await fetch(base + "/api/roadmaps", {
             method: "POST",

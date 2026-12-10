@@ -1,0 +1,91 @@
+name: Production API Smoke Test
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify production endpoints and HTTP behavior
+        env:
+          BASE_URL: https://trove-roadmap.vercel.app
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from "node:assert/strict";
+
+          const base = process.env.BASE_URL;
+          const root = await fetch(base + "/");
+          assert.equal(root.status, 200, "root route must return HTTP 200");
+          const html = await root.text();
+          assert.match(html, /Roadmap Catalog/, "root page must render the Roadmap Catalog");
+
+          const health = await fetch(base + "/api/health");
+          assert.equal(health.status, 200, "health endpoint must return HTTP 200");
+          const healthBody = await health.json();
+          assert.equal(healthBody.ok, true);
+          assert.equal(healthBody.service, "trove-roadmap");
+          assert.equal(healthBody.status, "healthy");
+
+          const catalogResponse = await fetch(base + "/api/roadmaps");
+          assert.equal(catalogResponse.status, 200, "catalog endpoint must return HTTP 200");
+          assert.match(catalogResponse.headers.get("content-type") || "", /application\\/json/i);
+          assert.equal(catalogResponse.headers.get("access-control-allow-origin"), "*");
+          assert.match(catalogResponse.headers.get("access-control-allow-methods") || "", /GET/);
+          const catalog = await catalogResponse.json();
+
+          let phases = 0, topics = 0, resources = 0;
+          const urls = new Set();
+          for (const roadmap of catalog.roadmaps ?? []) {
+            for (const phase of roadmap.phases ?? []) {
+              phases++;
+              for (const topic of phase.topics ?? []) {
+                topics++;
+                for (const resource of topic.resources ?? []) {
+                  resources++;
+                  if (resource.url) urls.add(resource.url);
+                }
+              }
+            }
+          }
+          assert.equal(catalog.categories?.length, 7, "category count changed");
+          assert.equal(catalog.roadmaps?.length, 14, "roadmap count changed");
+          assert.equal(phases, 42, "phase count changed");
+          assert.equal(topics, 168, "topic count changed");
+          assert.equal(resources, 173, "resource count changed");
+          assert.equal(urls.size, 122, "unique resource URL count changed");
+
+          const preflight = await fetch(base + "/api/roadmaps", {
+            method: "OPTIONS",
+            headers: { Origin: "https://example.com", "Access-Control-Request-Method": "GET" }
+          });
+          assert.equal(preflight.status, 204, "CORS preflight must return HTTP 204");
+          assert.equal(preflight.headers.get("access-control-allow-origin"), "*");
+          assert.match(preflight.headers.get("access-control-allow-methods") || "", /GET/);
+
+          const unsupported = await fetch(base + "/api/roadmaps", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ probe: true })
+          });
+          assert.equal(unsupported.status, 405, "unsupported methods must return HTTP 405");
+          const errorBody = await unsupported.json();
+          assert.equal(errorBody.ok, false);
+
+          console.log(JSON.stringify({
+            result: "PASS",
+            root: root.status,
+            health: health.status,
+            catalog: catalogResponse.status,
+            preflight: preflight.status,
+            unsupportedMethod: unsupported.status,
+            categories: catalog.categories.length,
+            roadmaps: catalog.roadmaps.length,
+            phases, topics, resources, uniqueUrls: urls.size
+          }, null, 2));
+          NODE

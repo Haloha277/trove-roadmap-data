@@ -5,6 +5,7 @@
   "description": "Curated learning roadmap catalog for Trove",
   "type": "module",
   "scripts": {
-    "validate": "node scripts/validate.mjs"
+    "validate": "node scripts/validate.mjs",
+    "audit:links": "node scripts/check-links.mjs"
   }
 }

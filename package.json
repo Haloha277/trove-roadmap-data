@@ -1,0 +1,10 @@
+{
+  "name": "trove-roadmap-data",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curated learning roadmap catalog for Trove",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  }
+}

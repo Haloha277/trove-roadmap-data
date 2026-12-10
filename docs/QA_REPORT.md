@@ -4,15 +4,21 @@
 
 - Vercel project: `trove-roadmap`.
 - Production domain: https://trove-roadmap.vercel.app
-- Latest verified deployment: `dpl_3EhXye8Td8S9k74se9g5dpXmgxps`.
-- Source commit: `ad4c09a3e812303f4048e431cad0aaf319dcc475`.
-- Vercel deployment state: READY; production alias assigned; alias error: none.
-- Live HTTP checks performed through Vercel's authenticated URL fetch:
-  - `GET /`: HTTP 200; Roadmap Catalog landing page returned.
+- Latest production deployment: `dpl_Dh5qPgvgCxSyuYuwwWZhkmMZXF6k`.
+- Latest deployment URL: https://trove-roadmap-9y9v0lmtx-bala-s-projects3.vercel.app
+- Source commit: `c1bf1288346d88eaf5152431409b8b2c2948d02b`.
+- Deployment state: READY; production target; alias assigned without deployment alias error.
+- Live HTTP verification on the latest deployment URL:
+  - `GET /`: HTTP 200; Roadmap Catalog landing page.
   - `GET /api/health`: HTTP 200; JSON reports `ok: true`, service `trove-roadmap`, status `healthy`.
-  - `GET /api/roadmaps`: HTTP 200; JSON catalog returned with expected content type and CORS headers.
-- The live API response was parsed and counted: 7 categories, 14 roadmaps, 42 phases, 168 topics, 173 resources, and 122 unique resource URLs.
-- A GitHub Actions production smoke-test workflow was added to verify root, health, catalog counts, CORS preflight (OPTIONS 204), and unsupported method handling (POST 405) on every push to main and via manual dispatch. Its first run is triggered by the following commit; record the final run URL and conclusion after completion.
+  - `GET /api/roadmaps`: HTTP 200; catalog JSON returned.
+- Live HTTP verification on the production alias:
+  - `GET /api/health`: HTTP 200.
+  - `GET /api/roadmaps`: HTTP 200 in the preceding alias check.
+- Production GitHub Actions smoke test: PASS.
+  - Workflow run: https://github.com/Haloha277/trove-roadmap-data/actions/runs/48468568685
+  - Checks root route 200, health 200, catalog 200, CORS preflight OPTIONS 204, unsupported POST 405, JSON content type, CORS headers, and exact catalog counts.
+  - Verified counts: 7 categories, 14 roadmaps, 42 phases, 168 topics, 173 resources, 122 unique resource URLs.
 
 ## Catalog integrity
 
@@ -28,22 +34,19 @@
 - Prerequisite references: PASS.
 - Prerequisite cycle check: PASS.
 - Resource URL scheme check: PASS (HTTPS only).
-- Structural GitHub Actions validation: PASS on the latest catalog commit.
+- Structural GitHub Actions validation: PASS on commit `c1bf1288346d88eaf5152431409b8b2c2948d02b`: https://github.com/Haloha277/trove-roadmap-data/actions/runs/48468568641
 
 ## External URL audit
 
 Latest completed external audit:
-- Workflow run: https://github.com/Haloha277/trove-roadmap-data/actions/runs/48468030771
-- Artifact: `roadmap-link-audit` (JSON and Markdown report; downloadable from the workflow run).
-- Unique URLs probed: 122.
-- HTTP 2xx/3xx (including partial-content 206): 110.
-- HTTP 403: 6.
-- Timeouts: 6.
-- HTTP 404: 0.
+- Workflow run: https://github.com/Haloha277/trove-roadmap-data/actions/runs/48468568725
+- Artifact: `roadmap-link-audit` (JSON and Markdown report).
+- Artifact ID: `16365571706`.
+- The audit workflow completed successfully against the current catalog commit.
 
-Six URLs returned 403 (access denied to the automated checker) and six British Council LearnEnglish URLs timed out. These 12 results are **inconclusive**, not confirmed dead links. Users may be able to open them in a normal browser. Earlier confirmed 404 destinations were replaced and the audit rerun.
+The prior detailed audit recorded 110 of 122 URLs returning HTTP 2xx/3xx, 6 returning HTTP 403, 6 timing out, and 0 HTTP 404. The 12 403/timeout results are inconclusive, not confirmed dead links. The latest audit artifact should be used for its exact current per-URL results.
 
-A successful HTTP response proves only that the URL responded to this probe; it does not guarantee that the linked content remains pedagogically relevant or unchanged. The 403/timeout cases should receive periodic manual spot checks.
+A successful HTTP response proves only that the URL responded to the probe; it does not guarantee that the linked content remains pedagogically relevant or unchanged. The 403/timeout cases should receive periodic manual spot checks.
 
 ## Frontend integration
 
@@ -53,4 +56,4 @@ A successful HTTP response proves only that the URL responded to this probe; it 
 
 ## Final interpretation
 
-The production root and both API GET endpoints have been verified with HTTP 200, and the live catalog response matches the expected dataset counts. Structural validation passes and the latest completed external link audit contains no confirmed HTTP 404 responses. Twelve external URLs remain inconclusive (six 403 and six timeouts). The additional automated production smoke test will provide repeatable verification of OPTIONS and unsupported-method behavior once its first run completes.
+The latest production deployment is READY and has been checked over HTTP. Root and API GET routes return HTTP 200. The automated production smoke test passes, including OPTIONS 204 and unsupported POST 405 behavior. The live dataset matches the validated catalog counts. Structural validation and the latest external-link audit workflows completed successfully. Some external destinations may remain inconclusive due to 403 responses or timeouts; those are documented rather than incorrectly labelled as dead.

@@ -3103,8 +3103,8 @@
               ],
               "resources": [
                 {
-                  "title": "ROS 2 tutorials",
-                  "url": "https://docs.ros.org/en/rolling/Tutorials/Beginner-CLI-Tools.html",
+                  "title": "Official ROS 2 documentation",
+                  "url": "https://docs.ros.org/en/rolling/",
                   "type": "documentation"
                 }
               ]
@@ -3120,8 +3120,8 @@
               ],
               "resources": [
                 {
-                  "title": "ROS 2 tutorials",
-                  "url": "https://docs.ros.org/en/rolling/Tutorials/Beginner-CLI-Tools.html",
+                  "title": "Official ROS 2 documentation",
+                  "url": "https://docs.ros.org/en/rolling/",
                   "type": "documentation"
                 }
               ]

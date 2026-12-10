@@ -12,6 +12,14 @@ This repository stores structured learning-roadmap metadata and outbound learnin
 - `scripts/validate.mjs` — local structural validator.
 - `.github/workflows/validate.yml` — validation on pushes and pull requests.
 - `docs/CONTENT_POLICY.md` — curation and verification rules.
+- `docs/QA_REPORT.md` — current quality-assurance status and limitations.
+
+## Current catalog
+
+- 7 categories
+- 14 roadmaps
+- 168 topic entries
+- 173 outbound resource links
 
 ## Data model
 
@@ -25,7 +33,7 @@ Requires Node.js 18 or newer.
 npm run validate
 ```
 
-The validator checks JSON parsing, required fields, unique IDs, category references, prerequisite references, HTTPS resource URLs, and basic roadmap integrity. It does **not** prove that every remote page is online or that a source's content is unchanged.
+The validator checks JSON parsing, required fields, unique IDs, category references, prerequisite references, cycles in prerequisites, HTTPS resource URLs, and basic roadmap integrity. It does **not** prove that every remote page is online or that a source's content is unchanged.
 
 ## Integration notes
 
@@ -35,11 +43,9 @@ The validator checks JSON parsing, required fields, unique IDs, category referen
 - Do not turn this into a learning dashboard. No progress bars, quizzes, course player, or invented completion statistics.
 - Open resource URLs directly; label the source type and avoid embedding or copying third-party course content.
 
-## Current catalog
+## Versioning
 
-- 7 categories
-- 14 roadmaps
-- 168 topic entries (12 per roadmap)
-- Resource links attached to each topic
+Catalog schema: `1.0.0`  
+Catalog data: `0.1.0`
 
-Catalog quality is versioned. The date above is the catalog preparation date, not a claim that every external URL was live-tested on that date.
+The preparation date in the dataset is not a claim that every external URL was live-tested on that date.

@@ -15,6 +15,10 @@
 - Prerequisite cycle check: PASS.
 - Resource URL scheme check: PASS (all links use HTTPS after upgrading the Modern Robotics link).
 
+## Automated link audit added
+
+A separate GitHub Actions workflow now checks unique external resource URLs on pushes, supports manual runs, and runs monthly. It uploads a timestamped JSON/Markdown report as a workflow artifact. The workflow is deliberately separate from structural validation because some providers may block automated probes.
+
 ## Not yet verified
 
 - Live HTTP availability and redirect destinations for all 173 links have not been checked.
